@@ -1,0 +1,13 @@
+{
+    "name": "microbit-radio",
+    "version": "0.0.1",
+    "description": "Wireless radio communication for micro:bit V2 Arcade",
+    "dependencies": {
+        "device": "*",
+        "radio": "*"
+    },
+    "files": [
+        "main.ts"
+    ],
+    "public": true
+}
